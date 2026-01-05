@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Mouad 👋
 
-<!--
-**DBScarface/DBScarface** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Software Engineer | Python & Web Enthusiast
 
-Here are some ideas to get you started:
+💻 I build software tools, dashboards, and automation projects.  
+🐍 Python | Flask | FastAPI | JavaScript | Git  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured Projects
+- Coming soon! Check back later.
+
+### 📫 Contact Me
+- Email: mouad.beniassad@gmail.com
+- LinkedIn: [https://www.linkedin.com/in/mouad-b/](https://www.linkedin.com/in/mouadb-assad/) 
